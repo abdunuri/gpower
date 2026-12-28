@@ -269,7 +269,7 @@ def main():
     
     # Create application
     application = Application.builder()\
-        .token("8076860650:AAEprRHsyLQFya7gZjQItySYtEyHHX8UsV8")\
+        .token(os.environ["TELEGRAM_BOT_TOKEN"])\
         .read_timeout(30)\
         .write_timeout(30)\
         .build()
